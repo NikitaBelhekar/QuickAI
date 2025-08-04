@@ -22,7 +22,6 @@ export const auth=async(req,res,next)=>{
             req.free_usage=0;
         }
         req.plan=hasPremiumPlan ? 'premium':'free';
-        console.log("auth");
         
         next();
     } catch (error) {

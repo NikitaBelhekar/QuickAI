@@ -51,7 +51,6 @@ export const generateArticle=async (req,res)=>{
             }
         })
     }
-    console.log("here");
     
     return res.json({success:true,content})
 
